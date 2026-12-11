@@ -1,0 +1,10 @@
+pywebview==5.4
+just_playback==1.0.0
+mutagen
+pythonnet
+pyinstaller
+pycloudmusic
+aiohttp
+aiofiles
+qrcode
+pillow

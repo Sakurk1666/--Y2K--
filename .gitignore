@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# PyInstaller 构建中间产物
+build/
+dist/
+
+# ffmpeg 二进制超过 GitHub 单文件 100MB 限制，请自行放置
+bin/ffmpeg.exe
+
+# 系统 / 编辑器
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
